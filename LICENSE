@@ -1,0 +1,23 @@
+MindVault - Personal Knowledge Base
+
+Copyright (c) 2026 Matei Bunea.
+
+All rights reserved.
+
+No permission is granted to reproduce, modify, distribute, sublicense,
+or commercially exploit the proprietary components of MindVault
+without prior written authorization from the applicable rights holder,
+except as permitted by applicable law.
+
+Third-party software and resources remain subject to their respective
+licenses. Nothing in this notice restricts the rights granted under
+those licenses.
+
+Nothing in this license restricts the modification or replacement
+of third-party libraries, or reverse engineering for debugging
+such modifications, to the extent permitted or required by the
+applicable third-party licenses, including the GNU Lesser General
+Public License (LGPL).
+
+See THIRD_PARTY_NOTICES.md and the licenses directory for additional
+information regarding third-party components.

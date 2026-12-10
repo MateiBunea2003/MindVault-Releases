@@ -1,0 +1,11 @@
+SQLite 3.49.2
+
+The core SQLite source code is in the public domain.
+
+SQLite may be used for personal and commercial purposes.
+
+Official copyright information:
+https://www.sqlite.org/copyright.html
+
+Official website:
+https://www.sqlite.org/
