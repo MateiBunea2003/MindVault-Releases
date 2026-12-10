@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="120"
+     height="120"
+     viewBox="0 0 120 120">
+
+    <rect x="5" y="5"
+          width="110" height="110"
+          rx="26"
+          fill="#1E293B"/>
+
+    <!-- Litera M -->
+    <path d="M26 85 V35 L60 68 L94 35 V85"
+          stroke="#818CF8"
+          stroke-width="8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          fill="none"/>
+
+    <!-- Litera V -->
+    <path d="M43 51 L60 89 L77 51"
+          stroke="#38BDF8"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          fill="none"/>
+
+    <!-- Nodurile retelei -->
+    <g fill="#C7D2FE">
+        <circle cx="26" cy="35" r="4.5"/>
+        <circle cx="94" cy="35" r="4.5"/>
+        <circle cx="26" cy="85" r="4.5"/>
+        <circle cx="94" cy="85" r="4.5"/>
+        <circle cx="60" cy="68" r="4.5"/>
+        <circle cx="60" cy="89" r="4.5"/>
+    </g>
+
+</svg>
