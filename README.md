@@ -145,6 +145,13 @@ MindVault's proprietary components are subject to its proprietary license.
 
 Third-party libraries and resources remain subject to their respective licenses.
 
+### Licensing Information
+
+- [MindVault Proprietary License](LICENSE)
+- [Third-Party Notices](THIRD_PARTY_NOTICES.md)
+- [Third-Party Licenses](licenses/)
+- [Third-Party Source Code Information](licenses/THIRD_PARTY_SOURCES.md)
+
 ## Developer
 
 **Matei Bunea**
